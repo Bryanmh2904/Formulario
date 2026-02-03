@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+         <h1>FORMULARIO</h1>
+         <form>
+          
+             <label>Nombre</label>
+             <input id="nombre" type="text" name="nombre" required><br><br>
+             
+             <label>Identificacion</label>
+             <input id="identificacion" type="number" name="identificacion" ><br><br>
+             
+             <label>Genero</label><br><br>
+             <input type="radio" name="genero" value="Masculino" required >Masculino
+             <input type="radio" name="genero" value="Femenino">Femenino<br><br>
+             
+             <label>Correo electronico</label>
+             <input id="Correo" type="email" name="correo" placeholder="ejemplo@correo.com" required><br><br>
+             
+             <label>Contraseña</label>
+             <input id="contraseña" type="password" name="contraseña" required><br><br>
+              
+            <label>Grado académico</label>
+            <select id="grado" name="grado" required>
+                <option value="">Seleccione una opcion</option>
+                <option>Primaria</option>
+                <option>Secundaria</option>
+                <option>Universitario</option>
+            </select><br><br>
+       
+            <label>Comentarios</label><br><br>
+            <textarea id="comentarios" name="comentarios" placeholder="Escriba aqui"></textarea><br><br>
+            
+             <p>Por favor marque la siguiente casilla:</p>
+             <input type="checkbox" id="condiciones" name="condiciones" required>
+             <label>Acepto terminos y condiciones</label><br><br>
+         
+             
+             <input type="submit" name="Enviar" value="Enviar">
+             <input type="reset" name="Limpiar" value="Limpiar">
+             
+         </form>
+         
+    </body>
+</html>
